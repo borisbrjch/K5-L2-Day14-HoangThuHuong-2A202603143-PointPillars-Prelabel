@@ -36,7 +36,7 @@ Leave-one-out (chọn trên các frame còn lại, chấm trên frame bỏ ra):
 ![so sánh](../../d14_<ID>/compare/<frame>.jpg)
 
 - `scripts/pp_compare.py` báo giảm 48% công sửa trên tập A.
-- Dự đoán ở mục 1 đúng hay sai? Giải thích bằng số box xóa/thêm/sửa: ...
+- Dự đoán ở mục 1 đúng hay sai? Giải thích bằng số box xóa/thêm/sửa: Dự đoán đúng, số box xoá/thêm/sửa lần lượt là 12/6/1
 
 ## 4. Tập B
 
@@ -44,10 +44,10 @@ Số đo từ `scripts/pp_prelabel.py --frames d14_<ID>/frames_B.txt --config d1
 
 | Xóa | Thêm | Sửa | Chi phí |
 |---:|---:|---:|---:|
-| | | | |
+| 42 | 29 | 3 | 43.1 |
 
-- Loại box tốn công sửa nhất ở tập B: ...
+- Loại box tốn công sửa nhất ở tập B: Car
 
 ## 5. Giới hạn
 
-- Nêu ít nhất 2 giới hạn (ví dụ: chỉ 3 frame tune; model KITTI không có Truck/Bus; chi phí là công thức, chưa phải thời gian sửa thật): ...
+- Nêu ít nhất 2 giới hạn (ví dụ: chỉ 3 frame tune; model KITTI không có Truck/Bus; chi phí là công thức, chưa phải thời gian sửa thật): 
